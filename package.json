@@ -4,6 +4,10 @@
   "description": "Dual-layer PDF document validator — content sanity check + cryptographic signature verification for Indonesian formal documents.",
   "type": "module",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "author": "Irfan Zharauri Nanda Sudiyanto",
   "engines": {
     "node": ">=22.0.0"
