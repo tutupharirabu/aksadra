@@ -14,6 +14,7 @@ Setiap task:
 Sesuai pekerjaan:
 
 - Menyentuh input PDF, regex, path file, OCR, signature, buffer, atau dependensi: `.agents/rules/security-rules.md`
+- Menyentuh UI demo (`demo/public/`): `.agents/rules/design-rules.md`
 
 Routing skill dan agent: `.agents/rules/README.md`.
 
