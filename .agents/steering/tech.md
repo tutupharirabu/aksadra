@@ -16,7 +16,7 @@ inclusion: always
 | CLI | `commander` + `picocolors` |
 | Demo | Express + multer, dev-only, tidak ikut tarball |
 | Uji | Jest (`node --experimental-vm-modules`), 11 suite di `test/` |
-| Distribusi | npm publik `@tutupharirabu/aksadra`, bin `pdf-validate` |
+| Distribusi | npm publik `aksadra`, bin `pdf-validate` |
 
 ## Perintah
 
