@@ -1,4 +1,4 @@
-# pdf-gate
+# Aksadra
 
 > **Dual-Layer PDF Document Validator**  
 > Validasi konten + verifikasi kriptografis digital signature untuk dokumen formal Indonesia.
@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D22.0.0-brightgreen)](https://nodejs.org/)
 [![Zero Trust](https://img.shields.io/badge/Zero%20Trust-✅-blue)](#)
-[![CodeQL](https://github.com/tutupharirabu/pdf-gate/actions/workflows/codeql.yml/badge.svg)](https://github.com/tutupharirabu/pdf-gate/actions/workflows/codeql.yml)
+[![CodeQL](https://github.com/tutupharirabu/aksadra/actions/workflows/codeql.yml/badge.svg)](https://github.com/tutupharirabu/aksadra/actions/workflows/codeql.yml)
 
 ---
 
@@ -38,7 +38,7 @@
 > Setelah itu, install seperti biasa:
 
 ```bash
-npm install @tutupharirabu/pdf-gate
+npm install @tutupharirabu/aksadra
 ```
 
 **Requirement**: Node.js >= 22.0.0
@@ -75,7 +75,7 @@ pdf-validate --list-schemas
 ### API
 
 ```js
-import { validatePDF } from '@tutupharirabu/pdf-gate';
+import { validatePDF } from '@tutupharirabu/aksadra';
 import { readFileSync } from 'fs';
 
 const buffer = readFileSync('./ijazah.pdf');
@@ -170,7 +170,7 @@ export default {
 
 ### Programmatic
 ```js
-import { registerSchema, validatePDF } from 'pdf-gate';
+import { registerSchema, validatePDF } from '@tutupharirabu/aksadra';
 registerSchema({ name: 'skck', /* ... */ });
 const result = await validatePDF(buffer, { schema: 'skck' });
 ```
@@ -297,7 +297,7 @@ npm run check:pack       # npm pack --dry-run (isi tarball)
 ## 📁 Structure
 
 ```
-pdf-gate/
+aksadra/
 ├── src/
 │   ├── index.js               # Public API
 │   ├── types.js               # JSDoc typedefs
@@ -323,7 +323,7 @@ pdf-gate/
 
 ### Arah pengembangan: integrasi [pdf-inspector](https://github.com/firecrawl/pdf-inspector) (Firecrawl)
 
-pdf-inspector adalah library Rust untuk klasifikasi & ekstraksi PDF tanpa OCR. Integrasinya memperkuat **jantung visi pdf-gate** — memastikan file yang diupload benar-benar sesuai peruntukannya (mis. ketentuan KTP → file selain KTP langsung ditolak):
+pdf-inspector adalah library Rust untuk klasifikasi & ekstraksi PDF tanpa OCR. Integrasinya memperkuat **jantung visi Aksadra** — memastikan file yang diupload benar-benar sesuai peruntukannya (mis. ketentuan KTP → file selain KTP langsung ditolak):
 
 ```
 Upload PDF → klasifikasi (10-50ms) → TextBased? → fingerprint langsung
@@ -331,7 +331,7 @@ Upload PDF → klasifikasi (10-50ms) → TextBased? → fingerprint langsung
                                 → Bukan KTP → ERROR: "terdeteksi sebagai Ijazah, bukan KTP"
 ```
 
-> **Catatan penting**: pdf-inspector TIDAK mengenali "KTP vs Ijazah" — ia hanya mengklasifikasi `TextBased/Scanned/ImageBased/Mixed` dan memperbaiki kualitas teks. Keputusan tipe dokumen tetap sepenuhnya milik pdf-gate (fingerprint + schema rules).
+> **Catatan penting**: pdf-inspector TIDAK mengenali "KTP vs Ijazah" — ia hanya mengklasifikasi `TextBased/Scanned/ImageBased/Mixed` dan memperbaiki kualitas teks. Keputusan tipe dokumen tetap sepenuhnya milik Aksadra (fingerprint + schema rules).
 
 | Fase | Isi | Estimasi | Status |
 |---|---|---|---|

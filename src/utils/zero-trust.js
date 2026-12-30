@@ -1,6 +1,6 @@
 /**
  * @module utils/zero-trust
- * @description Zero-trust security module for pdf-gate.
+ * @description Zero-trust security module for Aksadra.
  *              Provides network safety assertions, secure buffer disposal,
  *              dependency validation, and immutable context creation.
  *

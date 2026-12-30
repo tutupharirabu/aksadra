@@ -1,5 +1,5 @@
 /**
- * @module pdf-gate
+ * @module aksadra
  * @description Dual-layer PDF document validator — content sanity check +
  *              cryptographic signature verification for Indonesian formal documents.
  *
