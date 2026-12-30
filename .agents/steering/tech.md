@@ -2,7 +2,7 @@
 inclusion: always
 ---
 
-# pdf-gate — Tech
+# Aksadra — Tech
 
 ## Stack
 
@@ -16,7 +16,7 @@ inclusion: always
 | CLI | `commander` + `picocolors` |
 | Demo | Express + multer, dev-only, tidak ikut tarball |
 | Uji | Jest (`node --experimental-vm-modules`), 11 suite di `test/` |
-| Distribusi | GitHub Packages `@tutupharirabu/pdf-gate`, bin `pdf-validate` |
+| Distribusi | GitHub Packages `@tutupharirabu/aksadra`, bin `pdf-validate` |
 
 ## Perintah
 

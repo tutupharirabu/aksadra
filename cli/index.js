@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 
 /**
- * @module pdf-gate/cli
- * @description CLI entry-point for pdf-gate. Exposes the `pdf-validate` binary.
+ * @module aksadra/cli
+ * @description CLI entry-point for Aksadra. Exposes the `pdf-validate` binary.
  *
  *              Supports pretty-print (default), JSON output, and quiet mode.
  *

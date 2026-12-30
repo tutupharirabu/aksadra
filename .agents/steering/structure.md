@@ -2,7 +2,7 @@
 inclusion: always
 ---
 
-# pdf-gate — Structure
+# Aksadra — Structure
 
 File ini menjelaskan isi repo, letak kode baru, dan kontrak antar-modul.
 

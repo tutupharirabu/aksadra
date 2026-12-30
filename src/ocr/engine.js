@@ -1,6 +1,6 @@
 /**
  * @module ocr/engine
- * @description tesseract.js (WASM) engine wrapper for pdf-gate OCR.
+ * @description tesseract.js (WASM) engine wrapper for Aksadra OCR.
  *
  *              The engine and its traineddata are lazy-loaded: `tesseract.js`
  *              is imported dynamically the first time OCR actually runs, so

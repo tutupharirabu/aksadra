@@ -19,7 +19,7 @@ import * as zeroTrust from '../src/utils/zero-trust.js';
 
 // ─── Helpers ────────────────────────────────────────────────────────────────
 
-const TMP = join(tmpdir(), 'pdf-gate-sec-test');
+const TMP = join(tmpdir(), 'aksadra-sec-test');
 
 /**
  * Build a valid external schema JSON string for a given name.

@@ -1,5 +1,5 @@
 /**
- * Client-side script for pdf-gate validation UI demo
+ * Client-side script for Aksadra validation UI demo
  */
 
 document.addEventListener('DOMContentLoaded', () => {

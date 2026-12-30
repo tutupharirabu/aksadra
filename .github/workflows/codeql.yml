@@ -145,7 +145,7 @@ jobs:
         run: |
           CONFIG_PATH="$GITHUB_WORKSPACE/codeql-config-${{ matrix.profile }}.yml"
           {
-            echo "name: \"pdf-gate CodeQL config (${{ matrix.profile }})\""
+            echo "name: \"Aksadra CodeQL config (${{ matrix.profile }})\""
             echo "paths-ignore:"
             for p in ${{ join(matrix.paths-ignore, ' ') }}; do
               echo "  - '$p'"
