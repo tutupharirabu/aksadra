@@ -1,8 +1,8 @@
 ---
-description: Aturan kerja pdf-gate - scope, kode, git, verifikasi, dan definisi selesai. Baca di setiap task.
+description: Aturan kerja Aksadra - scope, kode, git, verifikasi, dan definisi selesai. Baca di setiap task.
 ---
 
-# pdf-gate — Engineering Rules
+# Aksadra — Engineering Rules
 
 ## Hard rules
 

@@ -1,4 +1,4 @@
-# pdf-gate — Agent Rules
+# Aksadra — Agent Rules
 
 Aturan yang mengikat semua agent di repo ini, melengkapi `AGENTS.md` dan `.agents/steering/**`. Kalau bertentangan, ikuti `engineering-rules.md` §Rule precedence.
 

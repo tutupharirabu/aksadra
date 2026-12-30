@@ -1,9 +1,9 @@
 ---
-description: Aturan desain UI demo pdf-gate - token, komponen, state, copy, aksesibilitas, dan polish. Baca saat menyentuh demo/public.
+description: Aturan desain UI demo Aksadra - token, komponen, state, copy, aksesibilitas, dan polish. Baca saat menyentuh demo/public.
 globs: ["demo/public/**"]
 ---
 
-# pdf-gate — Design Rules
+# Aksadra — Design Rules
 
 Berlaku hanya untuk UI demo (`demo/public/index.html`, `style.css`, `app.js`). Demo tidak ikut tarball npm. Aturan keamanan (`security-rules.md`) mengalahkan aturan desain.
 

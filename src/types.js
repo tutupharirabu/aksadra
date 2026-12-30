@@ -1,6 +1,6 @@
 /**
  * @module types
- * @description Shared JSDoc type definitions for the pdf-gate package.
+ * @description Shared JSDoc type definitions for the Aksadra package.
  *              These typedefs document the actual runtime shapes of objects
  *              flowing through Layer 1 (content sanity), Layer 2 (cryptographic
  *              signature verification), and the schema configuration system.
