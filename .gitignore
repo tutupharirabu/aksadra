@@ -6,7 +6,6 @@ node_modules/
 *.swo
 coverage/
 dist/
-.agents/
 *.heapdump
 *.core
 skills-lock.json

@@ -1,0 +1,62 @@
+---
+inclusion: always
+---
+
+# pdf-gate — Tech
+
+## Stack
+
+| Bagian | Pilihan |
+|---|---|
+| Bahasa | JavaScript ESM, JSDoc diperiksa `tsc --noEmit` (`strict`, `checkJs`) |
+| Runtime | Node ≥ 22, npm (`package-lock.json`) |
+| Parsing PDF | `pdfjs-dist`, teks dan metadata spasial per item |
+| Layer 2 | `@ninja-labs/verify-pdf` (PKCS#7) |
+| OCR | `tesseract.js` v6 WASM + `@napi-rs/canvas` untuk rasterisasi, diimpor lazy |
+| CLI | `commander` + `picocolors` |
+| Demo | Express + multer, dev-only, tidak ikut tarball |
+| Uji | Jest (`node --experimental-vm-modules`), 11 suite di `test/` |
+| Distribusi | GitHub Packages `@tutupharirabu/pdf-gate`, bin `pdf-validate` |
+
+## Perintah
+
+```sh
+npm install
+npm test                 # seluruh suite
+npm run typecheck        # tsc --noEmit
+npm run check:pack       # npm pack --dry-run, cek isi tarball
+npm run test:coverage
+npm run demo             # server demo, PORT default 3000
+```
+
+Uji CLI bisa dijalankan langsung: `node cli/index.js <file> --schema <name>`. Jangan pakai port 3000 kalau dipakai project lain; set `PORT` saat menjalankan demo.
+
+## Env
+
+Tidak ada env untuk pemrosesan inti. Demo membaca `PORT` dan `HOST`. Publikasi ke GitHub Packages membutuhkan `.npmrc` dengan `@tutupharirabu:registry=https://npm.pkg.github.com` dan token GitHub (`GITHUB_TOKEN`).
+
+## Verifikasi
+
+| Perubahan | Minimal yang dijalankan |
+|---|---|
+| Dokumen atau komentar | Tidak perlu |
+| `src/schemas/**` | `npm run typecheck`, `npx jest test/schemas.test.js`, dan suite layer yang terdampak |
+| `src/layer1/**` | `npm run typecheck`, `npx jest test/layer1.test.js test/layer2-regression.test.js` |
+| `src/layer2/**` | `npm run typecheck`, `npx jest test/layer2.test.js test/layer2-regression.test.js` |
+| `src/utils/**` | `npm run typecheck`, `npx jest test/security-fixes.test.js` dan suite pemakainya |
+| `src/index.js` | `npm run typecheck`, `npx jest test/integration.test.js test/security-fixes.test.js` |
+| `src/ocr/**` | `npm run typecheck`, `npx jest test/ocr.test.js test/ocr-failure.test.js` |
+| `src/generator/**` | `npm run typecheck`, `npx jest test/generator.test.js` |
+| `cli/index.js` | `npm run typecheck`, `npx jest test/cli.test.js` |
+| `demo/**` | `npm run typecheck`, uji endpoint `/api/schemas` dan upload PDF |
+| `package.json` atau isi tarball | `npm run typecheck`, `npm run check:pack`, dan suite terkait |
+
+Jest butuh `--experimental-vm-modules`; script `npm test` sudah memasangnya. Jalankan satu file lewat `node --experimental-vm-modules node_modules/.bin/jest test/<file>`.
+
+## CI
+
+`.github/workflows/ci.yml` menjalankan `npm ci`, `npm run typecheck`, `npm test`, dan `npm run check:pack` di Node 22 untuk push ke `development` dan `main` serta pull request. `codeql.yml` menjalankan CodeQL.
+
+## Publikasi
+
+Belum ada deploy situs. Rilis hanya lewat `npm publish` ke GitHub Packages setelah `npm test` (dipicu `prepublishOnly`). Jangan publish tanpa diminta. Tarball dibatasi oleh `files` di `package.json`: `src/`, `cli/`, `README.md`, `LICENSE`.
