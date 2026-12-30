@@ -59,4 +59,4 @@ Jest butuh `--experimental-vm-modules`; script `npm test` sudah memasangnya. Jal
 
 ## Publikasi
 
-Belum ada deploy situs. Rilis lewat `npm publish` ke registry publik npm (`publishConfig.access: public`) setelah `npm test` (dipicu `prepublishOnly`); `package.json` `repository` menautkan paket ke repo GitHub. Jangan publish tanpa diminta. Tarball dibatasi oleh `files` di `package.json`: `src/`, `cli/`, `README.md`, `LICENSE`.
+Belum ada deploy situs. Rilis lewat tag `v<versi>` (mis. `v0.1.1`) yang menjalankan `.github/workflows/publish.yml`: job `pack` menjalankan `npm ci`, typecheck, test, `check:pack`, lalu `npm pack`; job `publish` menerbitkan `aksadra` ke npm publik (trusted publishing/OIDC — trusted publisher harus dikonfigurasi di npmjs untuk repo dan workflow ini); job `github-packages` menerbitkan tarball yang sama sebagai `@tutupharirabu/aksadra` ke GitHub Packages memakai `GITHUB_TOKEN`. `package.json` `repository` menautkan paket ke repo GitHub. Jangan tag/publish tanpa diminta. Tarball dibatasi oleh `files` di `package.json`: `src/`, `cli/`, `README.md`, `LICENSE`.
