@@ -1,5 +1,5 @@
 {
-  "name": "@tutupharirabu/aksadra",
+  "name": "aksadra",
   "version": "0.1.0",
   "description": "Dual-layer PDF document validator — content sanity check + cryptographic signature verification for Indonesian formal documents.",
   "type": "module",
