@@ -26,17 +26,6 @@
 
 ## 🚀 Instalasi
 
-> **⚠️ Registry GitHub Packages**: Paket ini dipublikasikan ke **GitHub Packages**
-> (`@tutupharirabu:registry=https://npm.pkg.github.com`), bukan npmjs.com.
-> Konsumen harus menyiapkan file `.npmrc` dengan registry + token autentikasi GitHub Packages:
->
-> ```ini
-> @tutupharirabu:registry=https://npm.pkg.github.com
-> //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
-> ```
->
-> Setelah itu, install seperti biasa:
-
 ```bash
 npm install @tutupharirabu/aksadra
 ```
