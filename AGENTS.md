@@ -1,4 +1,4 @@
-# pdf-gate — Agent Entry Point
+# Aksadra — Agent Entry Point
 
 Validator PDF dua lapis untuk dokumen formal Indonesia: Layer 1 memeriksa kesesuaian isi dengan schema, Layer 2 memverifikasi tanda tangan digital PKCS#7. Library Node.js ESM dan CLI (`pdf-validate`), semua pemrosesan lokal tanpa jaringan. Repo ini publik.
 
@@ -14,6 +14,7 @@ Setiap task:
 Sesuai pekerjaan:
 
 - Menyentuh input PDF, regex, path file, OCR, signature, buffer, atau dependensi: `.agents/rules/security-rules.md`
+- Menyentuh UI demo (`demo/public/`): `.agents/rules/design-rules.md`
 
 Routing skill dan agent: `.agents/rules/README.md`.
 

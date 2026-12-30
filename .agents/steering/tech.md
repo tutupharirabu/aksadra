@@ -2,7 +2,7 @@
 inclusion: always
 ---
 
-# pdf-gate — Tech
+# Aksadra — Tech
 
 ## Stack
 
@@ -16,7 +16,7 @@ inclusion: always
 | CLI | `commander` + `picocolors` |
 | Demo | Express + multer, dev-only, tidak ikut tarball |
 | Uji | Jest (`node --experimental-vm-modules`), 11 suite di `test/` |
-| Distribusi | GitHub Packages `@tutupharirabu/pdf-gate`, bin `pdf-validate` |
+| Distribusi | npm publik `aksadra`, bin `pdf-validate` |
 
 ## Perintah
 
@@ -33,7 +33,7 @@ Uji CLI bisa dijalankan langsung: `node cli/index.js <file> --schema <name>`. Ja
 
 ## Env
 
-Tidak ada env untuk pemrosesan inti. Demo membaca `PORT` dan `HOST`. Publikasi ke GitHub Packages membutuhkan `.npmrc` dengan `@tutupharirabu:registry=https://npm.pkg.github.com` dan token GitHub (`GITHUB_TOKEN`).
+Tidak ada env untuk pemrosesan inti. Demo membaca `PORT` dan `HOST`. Publikasi ke npm publik memakai kredensial npm lokal; `.npmrc` repo hanya berisi `legacy-peer-deps=true`.
 
 ## Verifikasi
 
@@ -59,4 +59,4 @@ Jest butuh `--experimental-vm-modules`; script `npm test` sudah memasangnya. Jal
 
 ## Publikasi
 
-Belum ada deploy situs. Rilis hanya lewat `npm publish` ke GitHub Packages setelah `npm test` (dipicu `prepublishOnly`). Jangan publish tanpa diminta. Tarball dibatasi oleh `files` di `package.json`: `src/`, `cli/`, `README.md`, `LICENSE`.
+Belum ada deploy situs. Rilis lewat `npm publish` ke registry publik npm (`publishConfig.access: public`) setelah `npm test` (dipicu `prepublishOnly`); `package.json` `repository` menautkan paket ke repo GitHub. Jangan publish tanpa diminta. Tarball dibatasi oleh `files` di `package.json`: `src/`, `cli/`, `README.md`, `LICENSE`.

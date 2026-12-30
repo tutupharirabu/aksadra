@@ -7,7 +7,7 @@
  *                pdf-validate ./doc.pdf --schema-file ./custom-schema.js
  *
  *              Or programmatically:
- *                import { registerSchema } from 'pdf-gate';
+ *                import { registerSchema } from 'aksadra';
  *                import mySchema from './custom-schema.js';
  *                registerSchema(mySchema);
  */
