@@ -7,7 +7,7 @@ description: Aturan kerja Aksadra - scope, kode, git, verifikasi, dan definisi s
 ## Hard rules
 
 - Jangan mengarang hasil verifikasi. Laporkan hanya perintah dan uji yang benar-benar dijalankan.
-- Jangan commit, push, atau publish tanpa diminta. Repo ini publik dan package dipublikasikan ke GitHub Packages.
+- Jangan commit, push, atau publish tanpa diminta. Repo ini publik dan package dipublikasikan ke npm publik.
 - Jangan mencetak atau meng-commit isi `.env`, token, atau fixture PDF berisi data pribadi.
 - Jangan meninggalkan placeholder, stub, mock, `TODO`, atau fallback palsu.
 - Jangan melemahkan zero-trust, validasi input, batas ukuran, atau timeout regex demi meloloskan fitur.
