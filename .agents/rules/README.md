@@ -6,8 +6,9 @@ Aturan yang mengikat semua agent di repo ini, melengkapi `AGENTS.md` dan `.agent
 |---|---|
 | `engineering-rules.md` | Setiap task |
 | `security-rules.md` | Menyentuh input PDF, regex, path file, OCR, signature, buffer, atau dependensi |
+| `design-rules.md` | Menyentuh UI demo di `demo/public/` |
 
-Tidak ada `design-rules.md`: proyek ini library dan CLI. UI hanya ada di `demo/` (tidak dipublikasikan ke npm) dan tidak punya design system.
+`design-rules.md` hanya berlaku untuk UI demo (tidak dipublikasikan ke npm); inti proyek tetap library dan CLI.
 
 `description` dan `globs` di frontmatter membuat omp menampilkan aturan ini otomatis di daftar aturannya. Agent lain menemukannya lewat `AGENTS.md`.
 
