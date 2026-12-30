@@ -7,7 +7,7 @@
  *                pdf-validate ./doc.pdf --schema-file ./custom-schema.js
  *
  *              Or programmatically:
- *                import { registerSchema } from '@tutupharirabu/aksadra';
+ *                import { registerSchema } from 'aksadra';
  *                import mySchema from './custom-schema.js';
  *                registerSchema(mySchema);
  */

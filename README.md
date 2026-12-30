@@ -27,7 +27,7 @@
 ## 🚀 Instalasi
 
 ```bash
-npm install @tutupharirabu/aksadra
+npm install aksadra
 ```
 
 **Requirement**: Node.js >= 22.0.0
@@ -64,7 +64,7 @@ pdf-validate --list-schemas
 ### API
 
 ```js
-import { validatePDF } from '@tutupharirabu/aksadra';
+import { validatePDF } from 'aksadra';
 import { readFileSync } from 'fs';
 
 const buffer = readFileSync('./ijazah.pdf');
@@ -159,7 +159,7 @@ export default {
 
 ### Programmatic
 ```js
-import { registerSchema, validatePDF } from '@tutupharirabu/aksadra';
+import { registerSchema, validatePDF } from 'aksadra';
 registerSchema({ name: 'skck', /* ... */ });
 const result = await validatePDF(buffer, { schema: 'skck' });
 ```
