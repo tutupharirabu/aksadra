@@ -49,14 +49,10 @@ updates:
         patterns:
           - "*"
     # Catatan keamanan:
-    #   node-forge di-pin ke ^1.4.0 dan brace-expansion ke ^2.0.2 lewat
-    #   package.json `overrides` (keduanya override keamanan, lihat
-    #   docs/dependabot.md). Dependabot TIDAK menaikkan range `overrides`
-    #   lewat PR biasa (paket-paket itu bukan dependency langsung di
-    #   package.json), jadi tidak ada PR "update node-forge" yang perlu
-    #   di-ignore. Namun kami tambahkan allow + ignore eksplisit agar
-    #   jaring pengaman ganda: tidak ada versi node-forge < 1.4.0 yang
-    #   diusulkan Dependabot untuk dependency apa pun.
+    #   node-forge dipin ke ^1.6.0 dan brace-expansion ke ^2.1.8 (2.x)
+    #   lewat package.json `overrides` (override keamanan). Dependabot tetap
+    #   bisa membuka PR bump override, jadi allow + ignore di bawah menahan
+    #   usulan versi yang berada di bawah batas aman.
     allow:
       - dependency-name: "node-forge"
         update-types:
@@ -65,10 +61,10 @@ updates:
     ignore:
       - dependency-name: "node-forge"
         versions:
-          - "<1.4.0"
+          - "<1.6.0"
       - dependency-name: "brace-expansion"
         versions:
-          - "<2.0.2"
+          - "<2.1.8"
 
   # ---------------------------------------------------------------------------
   # 2. GitHub Actions — .github/workflows/* dan action.yml di root
