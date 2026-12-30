@@ -1,6 +1,6 @@
 /**
  * @module test/cli.test
- * @description Integration tests for the pdf-gate CLI.
+ * @description Integration tests for the Aksadra CLI.
  */
 
 import { execFile } from 'node:child_process';

@@ -1,6 +1,6 @@
 /**
  * @module test/ocr.test
- * @description OCR feature tests for pdf-gate:
+ * @description OCR feature tests for Aksadra:
  *              - OCR engine smoke tests on a synthetic (canvas-rendered) PNG
  *                with sertifikat-style text — no real documents involved.
  *              - `validatePDF()` OCR integration contract: auto-trigger on

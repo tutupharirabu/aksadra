@@ -1,9 +1,9 @@
 ---
-description: Aturan keamanan pdf-gate - zero-trust, input PDF, regex, path, OCR, signature, buffer, dan dependensi.
+description: Aturan keamanan Aksadra - zero-trust, input PDF, regex, path, OCR, signature, buffer, dan dependensi.
 globs: ["src/**/*.js", "cli/**/*.js", "demo/**/*.js", "package.json", "test/security-fixes.test.js", ".github/workflows/**"]
 ---
 
-# pdf-gate — Security Rules
+# Aksadra — Security Rules
 
 Risikonya ada di PDF yang tidak dipercaya: isi teks, regex dari schema, ukuran file, path dari CLI, dan signature digital yang diverifikasi.
 
