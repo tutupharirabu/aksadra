@@ -2,7 +2,7 @@ name: "CodeQL Advanced"
 
 on:
   push:
-    branches: [main]
+    branches: [main, development]
   pull_request:
   schedule:
     # Setiap Senin 03:27 UTC di branch default (main)
