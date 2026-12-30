@@ -46,6 +46,7 @@ Aturan keamanan tidak kalah oleh preferensi gaya. Kalau kode dan dokumen berbeda
 ## Git
 
 - Branch: `development` untuk semua proses dev. `main` hanya untuk rilis stabil. Cabut branch kerja dari `development`, buka PR ke `development`, dan PR ke `main` hanya saat rilis.
+- Setelah PR di-merge, hapus branch kerjanya yang sudah merge di lokal dan remote (`git branch -d <branch>`, `git push origin --delete <branch>`, lalu `git fetch --prune`). Jangan hapus `main` dan `development`; keduanya branch permanen.
 - Format commit: `<type>(<scope>): <ringkas>` dalam bahasa Inggris. Tipe: `feat`, `fix`, `perf`, `style`, `refactor`, `docs`, `chore`, `test`. Scope yang sudah dipakai: `layer1`, `layer2`, `ocr`, `schemas`, `generator`, `sanitizer`, `cli`, `security`, `deps`.
 - **Satu commit untuk satu tema besar.** Perubahan yang tidak berkaitan tidak digabung.
 - **Rencana dan catatan kerja agent (`plans/`, laporan audit, screenshot uji) tidak pernah masuk repo.**

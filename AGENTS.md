@@ -26,6 +26,7 @@ Routing skill dan agent: `.agents/rules/README.md`.
 - Tipe diperiksa lewat JSDoc: `npm run typecheck` harus bersih.
 - Fixture PDF berisi data pribadi tidak pernah di-commit.
 - Commit, push, dan publish hanya saat diminta.
+- Branch kerja yang sudah di-merge dihapus di lokal dan remote; `main` dan `development` adalah branch permanen dan tidak dihapus.
 
 ## Perintah utama
 
